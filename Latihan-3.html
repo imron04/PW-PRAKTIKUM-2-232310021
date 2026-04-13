@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+  <head>
+    <title></title>
+    <style>
+      header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        height: 50px;
+        background-color: green;
+      }
+      nav {
+        display: flex;
+        align-self: stretch;
+      }
+      a {
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        height: 100%;
+        color: white;
+        text-decoration: none;
+      }
+      a:hover {
+        background-color: blue;
+      }
+      a.aktif {
+        background-color: blue;
+      }
+      section {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        background-color: lightgrey;
+      }
+      section h2 {
+        width: 200px;
+        text-align: center;
+        font-size: 32px;
+      }
+      section p {
+        font-size: 16px;
+        font-weight: lighter;
+      }
+      article {
+        display: flex;
+
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .card {
+        width: 400px;
+        border: 1px solid red;
+      }
+      .card img {
+        width: 100%;
+      }
+      .card .bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .bottom button {
+        width: 100px;
+        padding: 3px;
+        background-color: white;
+        border: 1px solid blue;
+      }
+      .bottom button:hover {
+        background-color: blue;
+        color: white;
+      }
+      .bottom button.aktif {
+        background-color: blue;
+        color: white;
+      }
+      .konten {
+        padding: 10px;
+      }
+      .konten p {
+        margin: 0;
+        margin-bottom: 10px;
+      }
+      .bottom p {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6c/LOGO_IBIK.png"
+        width="40"
+        alt=""
+      />
+      <nav>
+        <a href="" class="aktif">Home</a>
+        <a href="Latihan-4.html">Profile</a>
+        <a href="">Contact us</a>
+      </nav>
+    </header>
+    <section>
+      <h2>“The purpose of our lives is to be happy.”</h2>
+      <p>-- Dalai Lama --</p>
+    </section>
+    <article>
+      <div class="card">
+        <img src="pengertian-atom.jpg" alt="" />
+        <div class="konten">
+          <p>
+            An atom is the smallest unit of ordinary matter that forms a
+            chemical element. Every solid, liquid, gas, and plasma is composed
+            of neutral or ionized atoms.
+          </p>
+          <div class="bottom">
+            <button>View</button>
+            <p>9 mins</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="pengertian-atom.jpg" alt="" />
+        <div class="konten">
+          <p>
+            World Wildlife Fund is committed to endangered species protection.
+            See how we are ensuring that the world our children inherit will be
+            home to the same.
+          </p>
+          <div class="bottom">
+            <button class="aktif">View</button>
+            <p>9 mins</p>
+          </div>
+        </div>
+      </div>
+    </article>
+    <footer style="margin: 20px; text-align: center">
+      Copyright &copy; IMRON 2026
+    </footer>
+  </body>
+</html>
